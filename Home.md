@@ -3,7 +3,7 @@ Welcome to the Misskey wiki!
 - **src** : メイン
   - **api** : API関係。APIを開発する時以外は用はないと思われる。
     - **rest** : REST APIたち。
-    - **socketio** : Socket.IOによるStreamin関係。
+    - **socketio** : Socket.IOによるStreaming関係。
   - **models** : Modelたち。あまり訪れる機会はないと思われる。
   - **web** : 公式Webクライアント(https://misskey.xyz)。
     - **controllers** : Web コントローラー。
