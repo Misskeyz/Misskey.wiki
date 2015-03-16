@@ -44,14 +44,18 @@ class HogeHuga
 
 # リテラル
 ## 文字列
-基本的にシングルクォーテーションを使用。
+基本的にシングルクォーテーションを使用。ただし単語にはバックスラッシュを使用。
 
 ```ls
-'poyo'
+'We love you.'
 ```
 
 ```ls
 "I'm happy."
+```
+
+```ls
+$ \h1 .find \img .add-class \hoge
 ```
 
 ## リスト
