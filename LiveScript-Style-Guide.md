@@ -1,20 +1,20 @@
 # コードレイアウト
+1行に1ステートメント
+
 ## インデント
 タブを使用。
-
-## 1行に1ステートメント
 
 ## switch
 `switch`と`|`は揃える
 
-```
+```ls
 switch
 | hoge => huga
 | hige => hogu
 | _ => hega
 ```
 
-```
+```ls
 result = switch x
          | 'foo' => 'bar'
          | _ => 'piyo'
@@ -23,23 +23,43 @@ result = switch x
 # 命名規則
 ダッシュを使用。ただしクラス名はUpperCamelCaseを使用。
 
-`to-string`
+```ls
+my-page = 'hoge'
+```
 
-`class HogeHuga`
+```ls
+class HogeHuga
+```
 
 # リテラル
 ## 文字列
 基本的にシングルクォーテーションを使用。
 
-`'poyo'`
+```ls
+'poyo'
+```
 
-`"I'm happy."`
+```ls
+"I'm happy."
+```
 
 ## リスト
-`[a, b, c]`
+```ls
+[a, b, c]
+```
 
 ### 文字列のリスト
-`<[ pi po pa ]>`
+```ls
+<[ pi po pa ]>
+```
+
+## オブジェクト
+```ls
+poyo: 20
+piyo:
+  payo: 42
+  peyo: 7
+```
 
 ## this
 `@`を`this`のエイリアスとして使用
@@ -50,18 +70,26 @@ result = switch x
 # コンマ
 可能な限り使用しない
 
-`[1 2 3]`
+```ls
+[1 2 3]
+```
 
-`Math.pow 8 4`
+```ls
+Math.pow 8 4
+```
 
 # 括弧
 可能な限り使用しない
 
-```
+```ls
 JSON.stringify do
   count: 300
   user: 'huga'
 ```
 
 # 関数呼び出し
-引数なしの時は `func!`
+引数なしの時は`!`を使用
+
+```ls
+func!
+```
