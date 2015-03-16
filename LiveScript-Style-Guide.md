@@ -21,12 +21,15 @@ result = switch x
 ```
 
 無名関数の時は`switch`を省略
+
+```ls
 C = (n, r) ->
   | r == 0 => 1
   | r == 1 => n
   | n == r => 1
   | (n / 2) < r => C n, n - r
   | _ => [n - r + 1 to n].reduce (*) / [1 to r].reduce (*)
+```
 
 # 命名規則
 ダッシュを使用。ただしクラス名はUpperCamelCaseを使用。
