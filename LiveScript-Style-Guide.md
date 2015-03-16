@@ -17,7 +17,7 @@ switch
 
 `to-string`
 
-```class HogeHuga`
+`class HogeHuga`
 
 # リテラル
 ## 文字列
