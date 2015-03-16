@@ -5,11 +5,19 @@
 ## 1行に1ステートメント
 
 ## switch
+`switch`と`|`は揃える
+
 ```
 switch
 | hoge => huga
 | hige => hogu
 | _ => hega
+```
+
+```
+result = switch x
+         | 'foo' => 'bar'
+         | _ => 'piyo'
 ```
 
 # 命名規則
