@@ -53,7 +53,11 @@ hoge-huga = new HogeHuga
 ```
 
 # this
-`@`を`this`のエイリアスとして使用。
+`@`を`this`の代わりに使用。
+
+# nullチェック
+`hoge?`を`hoge != null`の代わりに、`!hoge?`を`hoge == null`の代わりに使用。
+自動で、undefinedチェックも行ってくれます。
 
 # リテラル
 ## 文字列
