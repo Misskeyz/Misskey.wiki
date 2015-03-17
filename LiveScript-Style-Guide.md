@@ -1,13 +1,12 @@
-# 使用禁止キーワード
+# 使用禁止
 * `class`
 * `return`
 * `break`
 * `continue`
 * `while`
 * `until`
-
+* `case`
 * `otherwise`
-
 
 # コードレイアウト
 1行に1ステートメント
