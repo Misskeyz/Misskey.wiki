@@ -39,7 +39,7 @@ my-page = 'hoge'
 ```
 
 ```ls
-class HogeHuga
+hoge-huga = new HogeHuga
 ```
 
 # リテラル
