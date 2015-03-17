@@ -76,12 +76,6 @@ piyo:
   peyo: 7
 ```
 
-## this
-`@`を`this`のエイリアスとして使用
-
-## prototype
-`::`を`prototype`と`.prototype`のエイリアスとして使用 
-
 # コンマ
 可能な限り使用しない
 
