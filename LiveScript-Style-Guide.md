@@ -57,7 +57,7 @@ hoge-huga = new HogeHuga
 
 # nullチェック
 `hoge?`を`hoge != null`の代わりに、`!hoge?`を`hoge == null`の代わりに使用。
-自動で、undefinedチェックも行ってくれます。
+自動でundefinedチェックも行ってくれます。
 
 # リテラル
 ## 文字列
