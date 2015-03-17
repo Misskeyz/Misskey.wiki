@@ -4,6 +4,7 @@
 * `while`
 * `break`
 * `otherwise`
+* `continue`
 
 # コードレイアウト
 1行に1ステートメント
@@ -48,6 +49,9 @@ my-page = 'hoge'
 ```ls
 hoge-huga = new HogeHuga
 ```
+
+# this
+`@`を`this`のエイリアスとして使用。
 
 # リテラル
 ## 文字列
