@@ -1,6 +1,9 @@
 # 使用禁止キーワード
 * `return`
 * `class`
+* `while`
+* `break`
+* `otherwise`
 
 # コードレイアウト
 1行に1ステートメント
