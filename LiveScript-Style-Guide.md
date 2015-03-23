@@ -74,6 +74,16 @@ hoge-huga = new HogeHuga
 $ \h1 .find \img .add-class \hoge
 ```
 
+```ls
+user-name = 'sakurako'
+
+"hello, #user-name" # -> hello, sakurako
+
+"hello, #{user-name}himawari" # -> hello, sakurakohimawari
+
+"That's cool #{1 + 1}" # -> That's cool 2
+```
+
 ## リスト
 ```ls
 [a, b, c]
