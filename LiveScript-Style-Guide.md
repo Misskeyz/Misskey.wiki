@@ -25,12 +25,11 @@ switch
 ```
 
 ```ls
-result = switch x
-         | 'foo' => 'bar'
+result = | x == 'foo' => 'bar'
          | _ => 'piyo'
 ```
 
-無名関数の時は`switch`を省略
+`=`や`->`の直後は`switch`を省略
 
 ```ls
 C = (n, r) ->
