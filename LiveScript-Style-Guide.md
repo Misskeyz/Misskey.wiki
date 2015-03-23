@@ -102,6 +102,13 @@ piyo:
   peyo: 7
 ```
 
+## 真理値
+yes, no の方が分かりやすい場合はそれらを使用(true, false のエイリアス)
+```ls
+is-required = yes
+user.is-suspended = no
+```
+
 # コンマ
 可能な限り使用しない
 
