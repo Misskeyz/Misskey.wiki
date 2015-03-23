@@ -38,7 +38,7 @@ C = (n, r) ->
   | r == 1 => n
   | n == r => 1
   | (n / 2) < r => C n, n - r
-  | _ => [n - r + 1 to n].reduce (*) / [1 to r].reduce (*)
+  | _ => product [n - r + 1 to n] / product [1 to r]
 ```
 
 # 命名規則
