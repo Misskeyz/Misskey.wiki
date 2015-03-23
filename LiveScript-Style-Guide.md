@@ -12,7 +12,7 @@
 1行に1ステートメント
 
 ## インデント
-タブを使用。
+*タブ*を使用。
 
 ## switch
 `switch`と`|`は揃える
@@ -41,7 +41,7 @@ C = (n, r) ->
 ```
 
 # 命名規則
-ダッシュを使用。ただしクラス名はUpperCamelCaseを使用。
+ダッシュを使用。ただしクラス名は**UpperCamelCase**を使用。
 
 ```ls
 my-page = 'hoge'
@@ -56,7 +56,7 @@ hoge-huga = new HogeHuga
 
 # nullチェック
 `hoge?`を`hoge != null`の代わりに、`!hoge?`を`hoge == null`の代わりに使用。
-自動でundefinedチェックも行ってくれます。
+自動で*undefined*チェックも行ってくれます。
 
 # リテラル
 ## 文字列
