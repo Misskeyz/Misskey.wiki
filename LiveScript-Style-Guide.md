@@ -10,6 +10,8 @@
 * `.for-each`
 * `.map`
 * `.reduce`
+* `JSON.parse`
+* `JSON.stringify`
 
 # コードレイアウト
 1行に1ステートメント
