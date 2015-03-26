@@ -102,7 +102,7 @@ $ \h1 .find \img .add-class \hoge
 ```ls
 user-name = 'sakurako'
 "hello, #user-name" #=> hello, sakurako
-"hello, #{user-name} himawari" #=> hello, sakurako himawari
+"hello, #{user-name}-himawari" #=> hello, sakurako-himawari
 "That's cool #{1 + 1}" #=> That's cool 2
 ```
 
