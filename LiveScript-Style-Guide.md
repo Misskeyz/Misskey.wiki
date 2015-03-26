@@ -125,10 +125,13 @@ piyo:
 ```
 
 ## 真理値
-`yes`, `no` の方が分かりやすい場合はそれらを使用(`true`, `false` のエイリアス)
+`yes``no`、`on``off` の方が分かりやすい場合はそれらを使用(`true`, `false` のエイリアス)
 ```ls
 is-required = yes
 user.is-suspended = no
+
+server.compless = on
+server.minify = off
 ```
 
 # コンマ
