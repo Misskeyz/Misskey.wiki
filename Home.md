@@ -1,8 +1,6 @@
 Welcome to the Misskey wiki!
 
-- **src**
-  - **api**
-    - **rest** : Rest API
-    - **socketio** : Socket.IOのStreaming関係
-  - **models**
-  - **web** : 公式Webクライアント
+# Links
+- [https://misskey.xyz](https://misskey.xyz)
+- [http://misskey.net](http://misskey.net) (Alias)
+- [http://syuilo.com](http://syuilo.com)
