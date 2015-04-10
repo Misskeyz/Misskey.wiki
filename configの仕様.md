@@ -21,5 +21,6 @@ public-config:
   hostname: # including port
   url: # ex)  https://misskey.xyz
   api-url: # ex) https://api.misskey.xyz
+  streaming-url: # ex) https://api.misskey.xyz:1207
 webappid:
 ```
