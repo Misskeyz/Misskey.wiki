@@ -1,32 +1,25 @@
-```
-{
-	"themeColor": theme color
-	"sessionKey": sessionkey
-	"sessionSecret": sessionsecret
-	"cookie_pass": cookiepass
-	"mongo": {
-		"uri": eg: mongodb://localhost/Misskey
-		"options": {
-			"user": username
-			"pass": password
-		}
-	},
-	"redis": {
-		"host": eg: localhost
-		"port": port
-	},
-	"port": {
-		"web": port
-		"api": port
-		"streaming": port
-		"redis": port
-	},
-	"publicConfig": {
-		"domain": ホスト名 eg: misskey.xyz
-		"hostname" ポート番号を含むホスト名
-		"url": URL eg: https://misskey.xyz
-		"apiUrl": API URL eg: https://api.misskey.xyz
-	},
-	"webappid": WebアプリID
-}
+```ls
+theme-color:
+session-key:
+session-secret:
+cookie_pass:
+mongo:
+  uri: # ex) mongodb://localhost/Misskey
+  options:
+    user:
+    pass:
+redis:
+  host: # ex) localhost
+  port:
+port:
+  web:
+  api:
+  streaming:
+  redis:
+public-config:
+  domain: # ex) misskey.xyz
+  hostname: # including port
+  url: # ex)  https://misskey.xyz
+  api-url: # ex) https://api.misskey.xyz
+webappid:
 ```
