@@ -23,7 +23,7 @@
 	},
 	"publicConfig": {
 		"domain": ホスト名 eg: misskey.xyz
-		"hostname" domainのエイリアス
+		"hostname" ポート番号を含むホスト名
 		"url": URL eg: https://misskey.xyz
 		"apiUrl": API URL eg: https://api.misskey.xyz
 	},
