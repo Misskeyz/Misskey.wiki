@@ -17,6 +17,7 @@ port:
   streaming:
   redis:
 public-config:
+  env: # ex) production, development
   domain: # ex) misskey.xyz
   hostname: # including port
   url: # ex)  https://misskey.xyz
