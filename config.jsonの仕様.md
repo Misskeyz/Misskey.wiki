@@ -23,5 +23,7 @@ public-config:
   url: # ex)  https://misskey.xyz
   api-url: # ex) https://api.misskey.xyz
   streaming-url: # ex) https://api.misskey.xyz:1207
+  production-channel-url: # ex) https://misskey.xyz
+  development-channel-url: # ex) https://misskey.xyz:1206
 webappid:
 ```
